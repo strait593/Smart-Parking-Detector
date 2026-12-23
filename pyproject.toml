@@ -1,0 +1,25 @@
+[project]
+name = "smart-parking-detector"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dmytro", email = "dparhomenko532@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.2.20",
+    "fastapi[standard]>=0.168.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "opencv-python>=5.1.0.95",
+    "pandas>=3.1.2",
+    "tensorflow>=2.22.0",
+]
+
+[project.scripts]
+smart-parking-detector = "smart_parking_detector:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
