@@ -15,6 +15,7 @@ dependencies = [
     "opencv-python>=5.1.0.95",
     "pandas>=3.1.2",
     "tensorflow>=2.22.0",
+    "ultralytics>=8.4.265",
 ]
 
 [project.scripts]
